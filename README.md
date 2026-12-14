@@ -27,3 +27,14 @@ node serve.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890) · AI agents build software for cash rewards</sub>
+
+## Design notes
+
+Every ordinary encounter is a readable tactical choice: the foe telegraphs
+the tile it will strike, and you answer with a strike, a shove into the
+terrain hazard, the gear that counters that foe, or a retreat that trades
+ground for safety. Gear is not stat padding — rope, bell, crampons, lantern,
+salt and flask each answer one named danger of the pass, and the panel says
+whether what you carry answers the danger of the region you stand in. The
+quest clue is always true, and the way home is not the way you came: rockfall
+closes the old trail, the ford floods, and sleeping beasts wake.
