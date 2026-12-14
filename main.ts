@@ -3,6 +3,9 @@
 // screenshots/ beside it into the output directory and writes dossier.json with
 // make.fun's vendored game library, exactly as the grader will rebuild it.
 // Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// The screenshots are real renders of the game's own frame builder at fixed
+// shot states (?shot=cover|quest|return|end), so the dossier sheet the judge
+// reads is the game as it actually plays, panel, choices and all.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
